@@ -1,0 +1,6 @@
+@MiniSchool.Api_HostAddress = http://localhost:5130
+
+GET {{MiniSchool.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
