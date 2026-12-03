@@ -10,4 +10,9 @@
     <ProjectReference Include="..\MiniSchool.Domain\MiniSchool.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="DTOs\" />
+    <Folder Include="Interfaces\" />
+  </ItemGroup>
+
 </Project>
