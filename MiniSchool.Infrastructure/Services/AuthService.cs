@@ -4,7 +4,7 @@ using System.Text;
 
 namespace MiniSchool.Infrastructure.Services
 {
-    internal class AuthService
+    public class AuthService
     {
     }
 }

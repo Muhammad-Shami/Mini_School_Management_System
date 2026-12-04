@@ -4,7 +4,9 @@ using System.Text;
 
 namespace MiniSchool.Application.DTOs
 {
-    internal class LoginDto
+    public class LoginDto
     {
+        public string Email { get; set; } = "";
+        public string Password { get; set; } = "";
     }
 }

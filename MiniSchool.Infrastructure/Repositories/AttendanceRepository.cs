@@ -4,7 +4,7 @@ using System.Text;
 
 namespace MiniSchool.Infrastructure.Repositories
 {
-    internal class AttendanceRepository
+    public class AttendanceRepository
     {
     }
 }

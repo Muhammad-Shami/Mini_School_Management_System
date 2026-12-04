@@ -1,10 +1,13 @@
-﻿using System;
+﻿using MiniSchool.Application.DTOs;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
 namespace MiniSchool.Application.Interfaces
 {
-    internal class IAttendanceRepository
+    public interface IAttendanceRepository
     {
+        Task<List<AttendanceSummaryDto>> GetMonthlySummaryAsync(
+            int classId, int year, int month);
     }
 }

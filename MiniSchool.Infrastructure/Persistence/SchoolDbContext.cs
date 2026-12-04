@@ -4,7 +4,7 @@ using System.Text;
 
 namespace MiniSchool.Infrastructure.Persistence
 {
-    internal class SchoolDbContext
+    public class SchoolDbContext
     {
     }
 }

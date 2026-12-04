@@ -4,7 +4,8 @@ using System.Text;
 
 namespace MiniSchool.Application.Interfaces
 {
-    internal class IAuthService
+    public interface IAuthService
     {
+        Task<string?> LoginAsync(string email, string password);
     }
 }

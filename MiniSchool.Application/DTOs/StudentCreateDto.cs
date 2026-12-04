@@ -4,7 +4,13 @@ using System.Text;
 
 namespace MiniSchool.Application.DTOs
 {
-    internal class StudentCreateDto
+    public class StudentCreateDto
     {
+        public string AdmissionNo { get; set; } = "";
+        public string FirstName { get; set; } = "";
+        public string LastName { get; set; } = "";
+        public DateOnly DateOfBirth { get; set; }
+        public string GuardianName { get; set; } = "";
+        public string GuardianPhone { get; set; } = "";
     }
 }
