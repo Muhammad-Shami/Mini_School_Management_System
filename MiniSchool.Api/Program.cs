@@ -7,11 +7,12 @@ builder.Services.AddControllers();
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
+// Middleware lines (checkpoints)
 
-app.UseHttpsRedirection();
+app.UseHttpsRedirection();  // come from secure path
 
-app.UseAuthorization();
+app.UseAuthorization();   //checks whether the request sender is allowed to send this request?
 
-app.MapControllers();
+app.MapControllers();  //connects URLs to controllers
 
-app.Run();
+app.Run();  //starts the web server and switches the app on

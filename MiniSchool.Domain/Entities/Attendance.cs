@@ -13,7 +13,8 @@ namespace MiniSchool.Domain.Entities
         public AttendanceStatus Status { get; set; }
         public string? Remarks { get; set; }
 
-        //Attendance is linked to a specific enrollment, which in turn links to a student and a class providing complete record access.
+        //Attendance is linked to a specific enrollment,
+        //which in turn links to a student and a class providing complete record access.
         //attendance.Enrollment.Student.FirstName
         public Enrollment Enrollment { get; set; } = null!;
     }
