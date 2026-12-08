@@ -5,9 +5,8 @@ using System.Text;
 
 namespace MiniSchool.Application.Interfaces
 {
-    public interface IClassRepository
+    public interface IClassRepository : IGenericRepository<SchoolClass>
     {
-        Task<List<SchoolClass>> GetAllAsync();
-        Task AddAsync(SchoolClass schoolClass);
+        Task<bool> NameExistsAsync(string name);
     }
 }
