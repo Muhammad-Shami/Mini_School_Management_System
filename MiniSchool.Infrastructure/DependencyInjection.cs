@@ -3,6 +3,7 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using MiniSchool.Application.Common;
 using MiniSchool.Application.Interfaces;
+using MiniSchool.Application.Mapping;
 using MiniSchool.Application.Services;
 using MiniSchool.Infrastructure.Persistence;
 using MiniSchool.Infrastructure.Repositories;
@@ -42,7 +43,9 @@ public static class DependencyInjection
 
         services.AddSingleton<IPasswordHasher, PasswordHasher>();
         services.AddScoped<IAuthService, AuthService>();
-
+        // AutoMapper
+        services.AddAutoMapper(cfg => cfg.AddProfile<MappingProfile>());
         return services;
     }
+
 }

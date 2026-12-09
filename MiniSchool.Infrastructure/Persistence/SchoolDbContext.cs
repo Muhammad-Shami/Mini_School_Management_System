@@ -4,7 +4,7 @@ using MiniSchool.Domain.Entities;
 namespace MiniSchool.Infrastructure.Persistence;
 
 
-//Database se baat karne wala class (EF Core).
+//Database se baat karne wali class (EF Core).
 //Har DbSet = database ki ek table.
 
 public class SchoolDbContext : DbContext
