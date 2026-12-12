@@ -13,7 +13,7 @@ namespace MiniSchool.Infrastructure.Services;
 
 public class AuthService : IAuthService
 {
-    private static readonly string[] AllowedRoles = { "Admin", "Teacher" };
+    private static readonly string[] AllowedRoles = { "Admin", "Teacher", "Student" };
 
     private readonly IUserRepository _users;
     private readonly IPasswordHasher _hasher;

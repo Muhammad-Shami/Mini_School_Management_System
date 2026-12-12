@@ -55,7 +55,7 @@ namespace MiniSchool.Api.Controllers
         public async Task<ActionResult<ApiResponse<object>>> Delete(int id)
         {
             await _studentService.DeleteAsync(id);
-            return Ok(ApiResponse<object>.Ok(new { }, "Student inactived"));
+            return Ok(ApiResponse<object>.Ok(new { }, "Student deactivated successfully"));
         }
     }
 }
