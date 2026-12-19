@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Database/" />
+  <Project Path="MiniSchool.Api/MiniSchool.Api.csproj" Id="00b174b3-4a7b-4d58-8bf6-71b7e175bbe7" />
+  <Project Path="MiniSchool.Application/MiniSchool.Application.csproj" Id="043bcf2a-de4f-4903-93a3-197832cc92c8" />
+  <Project Path="MiniSchool.Domain/MiniSchool.Domain.csproj" Id="80adc298-1ac0-4294-94d4-9e2b3433cc82" />
+  <Project Path="MiniSchool.Infrastructure/MiniSchool.Infrastructure.csproj" Id="7b293732-07c9-4799-9364-769bfb9d6fc0" />
+</Solution>
